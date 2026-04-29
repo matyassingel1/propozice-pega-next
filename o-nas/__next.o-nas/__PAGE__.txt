@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[44078,["/propozice-pega-next/_next/static/chunks/0nn7n.jcettf6.js","/propozice-pega-next/_next/static/chunks/0fhmr4qxbatbu.js"],"ClientPageRoot"]
+3:I[89847,["/propozice-pega-next/_next/static/chunks/0nn7n.jcettf6.js","/propozice-pega-next/_next/static/chunks/0fhmr4qxbatbu.js","/propozice-pega-next/_next/static/chunks/0xymwaxcgp1zh.js","/propozice-pega-next/_next/static/chunks/0gt~_q5.27z8a.js"],"default"]
+6:I[60227,["/propozice-pega-next/_next/static/chunks/0nn7n.jcettf6.js","/propozice-pega-next/_next/static/chunks/0fhmr4qxbatbu.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/propozice-pega-next/_next/static/chunks/0xymwaxcgp1zh.js","async":true}],["$","script","script-1",{"src":"/propozice-pega-next/_next/static/chunks/0gt~_q5.27z8a.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"sFbVY2nwTTYpo6UYVGO_0"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
